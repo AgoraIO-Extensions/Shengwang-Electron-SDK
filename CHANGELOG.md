@@ -1,5 +1,7 @@
 
 
+## [4.6.3-build.142-rc.1](https://github.com/AgoraIO-Extensions/Shengwang-Electron-SDK/compare/v4.6.3-build.141-rc.4...v4.6.3-build.142-rc.1) (2026-12-31)
+
 ## [4.6.3-build.141-rc.4](https://github.com/AgoraIO-Extensions/Shengwang-Electron-SDK/compare/v4.6.3-build.141-rc.3...v4.6.3-build.141-rc.4) (2026-11-18)
 
 
